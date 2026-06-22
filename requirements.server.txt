@@ -1,0 +1,8 @@
+insightface
+onnxruntime
+opencv-python-headless
+opencv-contrib-python-headless
+numpy
+scikit-learn
+flask
+requests

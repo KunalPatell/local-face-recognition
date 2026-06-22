@@ -1,0 +1,9 @@
+insightface
+onnxruntime
+opencv-python
+opencv-contrib-python
+numpy
+scikit-learn
+flask
+requests
+ultralytics
